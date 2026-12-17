@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101923" />
+  <meta name="description" content="Checkout your Twenty Seven order." />
+  <title>Checkout — TWENTY SEVEN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="checkout">
+  <div class="announcement"><span>TWENTY SEVEN</span><i></i><span>THE EVERYDAY UNIFORM</span><i></i><span>DEMO CHECKOUT</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Twenty Seven home"><span class="brand-mark">27</span><span class="brand-word">TWENTY<br>SEVEN</span></a>
+    <nav class="desktop-nav"><a href="index.html">HOME</a><a href="product.html">SHOP</a><a class="active" href="checkout.html">CHECKOUT</a></nav>
+    <div class="header-actions"><a class="text-link" href="product.html">CONTINUE SHOPPING ↗</a></div>
+  </header>
+
+  <main class="checkout-page section-wrap">
+    <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><a href="product.html">Cart</a><span>/</span><strong>Checkout</strong></div>
+    <div class="checkout-heading"><p class="eyebrow">STEP 02 / CHECKOUT</p><h1>LET'S MAKE<br><em>IT YOURS.</em></h1><p>Enter your delivery details, review your order, then complete this demo purchase.</p></div>
+
+    <div class="checkout-layout">
+      <section class="checkout-form-panel">
+        <div class="checkout-step-heading"><span>01</span><div><h2>CONTACT & DELIVERY</h2><p>Where should we send your order?</p></div></div>
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-grid">
+            <label class="field field-full">FULL NAME<input name="name" type="text" autocomplete="name" placeholder="Your full name" required minlength="2"></label>
+            <label class="field">PHONE NUMBER<input name="phone" type="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required minlength="8"></label>
+            <label class="field">EMAIL ADDRESS <span class="optional">OPTIONAL</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
+            <label class="field field-full">CITY / AREA<input name="city" type="text" autocomplete="address-level2" placeholder="City or area" required></label>
+            <label class="field field-full">FULL DELIVERY ADDRESS<textarea name="address" autocomplete="street-address" placeholder="Street, building, floor, apartment..." required minlength="8"></textarea></label>
+            <label class="field field-full">ORDER NOTES <span class="optional">OPTIONAL</span><textarea name="notes" placeholder="Anything we should know?" rows="2"></textarea></label>
+          </div>
+          <div class="checkout-disclaimer"><span>ⓘ</span><p>This is a test storefront. Your details stay in this browser only. No order is sent to a seller and no payment is taken.</p></div>
+          <button class="button button-light purchase-button" type="submit">PURCHASE <span class="purchase-total">1,075 EGP</span> <b>↗</b></button>
+          <a class="back-to-cart" href="product.html">← BACK TO PRODUCT</a>
+        </form>
+      </section>
+
+      <aside class="order-summary-panel">
+        <div class="order-summary-top"><p class="eyebrow">YOUR SELECTION</p><h2>ORDER SUMMARY</h2></div>
+        <div class="checkout-items"></div>
+        <div class="summary-total"><span>SUBTOTAL</span><strong class="checkout-amount">1,075 EGP</strong></div>
+        <div class="summary-total muted"><span>DELIVERY</span><strong>Calculated later</strong></div>
+        <div class="summary-total grand-total"><span>DEMO TOTAL</span><strong class="checkout-amount">1,075 EGP</strong></div>
+        <p class="summary-footnote">No shipping fee or payment method is configured in this demo.</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">TWENTY SEVEN<span>®</span></a><p>EVERYDAY UNIFORM. OWN YOUR WAY.</p><span>© 2026 TWENTY SEVEN</span></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

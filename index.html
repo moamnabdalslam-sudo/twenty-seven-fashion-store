@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101923" />
+  <meta name="description" content="Twenty Seven — everyday streetwear essentials." />
+  <title>TWENTY SEVEN — Everyday Uniform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="announcement"><span>TWENTY SEVEN</span><i></i><span>THE EVERYDAY UNIFORM</span><i></i><span>NEW SEASON, SAME ATTITUDE</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Twenty Seven home"><span class="brand-mark">27</span><span class="brand-word">TWENTY<br>SEVEN</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a class="active" href="index.html">HOME</a><a href="#featured">SHOP</a><a href="#story">THE BRAND</a></nav>
+    <div class="header-actions">
+      <button class="bag-button" type="button" data-open-cart aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span>BAG</span><b class="cart-count">0</b></button>
+      <button class="mobile-menu-toggle" type="button" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-nav"><a href="index.html">HOME</a><a href="index.html#featured">SHOP</a><a href="index.html#story">THE BRAND</a></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> BUILT FOR EVERY DAY</p>
+        <h1>MOVE<br><em>YOUR</em><br>WAY.</h1>
+        <p class="hero-description">Easy silhouettes. Considered details. Pieces made to move with you.</p>
+        <a class="button button-light" href="product.html">DISCOVER THE DROP <span>↗</span></a>
+        <div class="hero-index"><span>01</span><span class="index-line"></span><span>01 PRODUCT IN THIS DROP</span></div>
+      </div>
+      <a class="hero-image-wrap" href="product.html" aria-label="Shop Twenty Seven Classic Sweatpants">
+        <div class="hero-image-frame"><img src="assets/sweatpants-black-main.jpg" alt="Twenty Seven Classic Sweatpants in black" /></div>
+        <span class="hero-image-caption">TWENTY SEVEN / CLASSICS</span>
+        <span class="hero-roundel">27<br><small>STUDIO</small></span>
+      </a>
+      <div class="hero-side-note">DESIGNED FOR THE IN-BETWEEN.</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement"><div>KEEP IT MOVING <span>✳</span> KEEP IT SIMPLE <span>✳</span> KEEP IT YOURS <span>✳</span> KEEP IT MOVING <span>✳</span> KEEP IT SIMPLE <span>✳</span> KEEP IT YOURS <span>✳</span></div></section>
+
+    <section class="featured section-wrap" id="featured">
+      <div class="section-heading"><div><p class="eyebrow">THE FIRST DROP / 001</p><h2>THE<br><em>ESSENTIAL.</em></h2></div><p class="section-note">One statement piece.<br>Three color options.</p></div>
+      <a class="product-card" href="product.html">
+        <div class="product-card-image"><img src="assets/sweatpants-black-main.jpg" alt="Twenty Seven Classic Sweatpants in black" /><span class="card-tag">UNISEX</span><span class="card-arrow">↗</span></div>
+        <div class="product-card-info"><div><h3>Twenty Seven Classic Sweatpants</h3><p>BLACK / GREY / BROWN</p></div><strong>1,075 EGP</strong></div>
+      </a>
+      <div class="center-cta"><a class="text-link" href="product.html">VIEW PRODUCT <span>↗</span></a></div>
+    </section>
+
+    <section class="brand-story" id="story"><div class="story-mark">27</div><div class="story-copy"><p class="eyebrow">A LITTLE LESS ORDINARY</p><h2>YOUR EVERYDAY.<br><em>YOUR RULES.</em></h2><p>Twenty Seven keeps it confident and uncomplicated: wearable pieces, strong details, and room to make every look your own.</p><a href="product.html" class="text-link">EXPLORE THE PIECE <span>↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">TWENTY SEVEN<span>®</span></a><p>EVERYDAY UNIFORM. OWN YOUR WAY.</p><span>© 2026 TWENTY SEVEN</span></footer>
+
+  <div class="cart-backdrop" data-close-cart></div>
+  <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>SHOPPING BAG <span class="cart-count">0</span></h2></div><button class="close-drawer" type="button" data-close-cart aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items"></div>
+    <div class="cart-empty"><span class="empty-bag-icon">＋</span><h3>Your bag is waiting.</h3><p>Find something that feels like you.</p><a href="product.html" class="button button-light">SHOP THE DROP <span>↗</span></a></div>
+    <div class="drawer-foot"><div class="subtotal"><span>SUBTOTAL</span><strong class="cart-subtotal">0 EGP</strong></div><p class="drawer-disclaimer">Demo checkout only. No payment is processed.</p><button class="button button-light checkout-button" type="button">INITIATE CHECKOUT <span>↗</span></button></div>
+  </aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
